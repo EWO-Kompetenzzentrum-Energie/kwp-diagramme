@@ -1,0 +1,16 @@
+# Zum Einfügen in den Embed-Block der StoryMap:
+# den iFrame-Code unter der jeweiligen Bezeichnung kopieren.
+# Nicht die nackte URL aus dem src einfügen — dann erzwingt
+# StoryMaps eine eigene, flache Blockhöhe.
+
+Potenzialanalyse: Wirtschaftliches und technisches Potenzial je Energieträger
+<iframe src="https://ewo-kompetenzzentrum-energie.github.io/kwp-diagramme/potenzial_waakirchen.html" width="100%" height="550" title="Waakirchen: Potenzialanalyse: Wirtschaftliches und technisches Potenzial je Energieträger" style="border:0" loading="lazy"></iframe>
+
+Entwicklung Wärmemix (Nutzwärme)
+<iframe src="https://ewo-kompetenzzentrum-energie.github.io/kwp-diagramme/nutzwaerme_waakirchen.html" width="100%" height="550" title="Waakirchen: Entwicklung Wärmemix (Nutzwärme)" style="border:0" loading="lazy"></iframe>
+
+Entwicklung CO₂-Emissionen
+<iframe src="https://ewo-kompetenzzentrum-energie.github.io/kwp-diagramme/co2_entwicklung_waakirchen.html" width="100%" height="550" title="Waakirchen: Entwicklung CO₂-Emissionen" style="border:0" loading="lazy"></iframe>
+
+Entwicklung Wärmemix Endenergie
+<iframe src="https://ewo-kompetenzzentrum-energie.github.io/kwp-diagramme/waermemix_endenergie_waakirchen.html" width="100%" height="550" title="Waakirchen: Entwicklung Wärmemix Endenergie" style="border:0" loading="lazy"></iframe>
